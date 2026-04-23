@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Diganti jadi biru solid agar sama dengan login & register */
+    background-color: #ad0505; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background-color: white;
+    width: 400px;
+    padding: 40px;
+    /* Dibuat lebih bulat (30px) sesuai foto monitor */
+    border-radius: 30px; 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h2 {
+    color: #333; /* Warna teks lebih gelap agar elegan */
+    margin-bottom: 25px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+/* Input dibuat lebih bulat dan warnanya agak kebiruan soft */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+    background-color: #f8fafc;
+}
+
+input:focus, select:focus {
+    border-color: #ad0505;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.btn-save {
+    flex: 1.5; /* Tombol simpan lebih lebar sedikit */
+    background-color: #ad0505; /* Biru pekat sesuai tombol login */
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-cancel {
+    flex: 1;
+    background-color: #edf2f7;
+    color: #4a5568;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.btn-save:hover { background-color: #ad0505; }
+.btn-cancel:hover { background-color: #e2e8f0; }

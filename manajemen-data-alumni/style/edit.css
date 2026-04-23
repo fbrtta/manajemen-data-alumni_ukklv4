@@ -1,0 +1,118 @@
+/* --- EDIT CSS: FINAL ALIGNMENT --- */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ad0505; /* Disesuaikan ke biru pekat sesuai dashboard */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Pastikan class card/box sesuai dengan yang ada di edit.php */
+.login-card, .box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    width: 450px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-card h2, .box h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* --- PERBAIKAN KOLOM JURUSAN & INPUT --- */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    display: block;
+    background-color: #f9f9f9;
+    /* Memastikan tinggi select sama dengan input lainnya */
+    height: 45px; 
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #ad0505;
+    background-color: #fff;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+/* Tombol Simpan */
+.btn-primary, button[name="update"] {
+    flex: 1;
+    background-color: #ad0505; 
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover, button[name="update"]:hover {
+    background-color: #ad0505;
+}
+
+/* --- PERBAIKAN TOMBOL BATAL --- */
+.btn-batal {
+    flex: 1;
+    background-color: #f1f1f1; 
+    color: #555;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    border: 1px solid #ddd;
+}
+
+.btn-batal:hover {
+    background-color: #e4e4e4;
+    color: #333;
+}

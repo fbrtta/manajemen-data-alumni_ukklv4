@@ -1,0 +1,150 @@
+/* --- DASHBOARD CSS: FINAL RED EDITION --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: url('../assets/telkom.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Layer transparan untuk background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(247, 149, 149, 0.5); 
+    z-index: 0;
+}
+
+.main-wrapper {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+/* Header biruSolid dengan Flexbox agar tidak berantakan */
+header {
+    background: #ad0505; 
+    padding: 15px 40px;
+    color: rgb(250, 247, 247);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+header h2 {
+    font-size: 22px;
+    text-align: center;
+    
+}
+
+.logout {
+    background: #333;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Tabel Glassmorphism (Transparan) */
+.card {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 1100px;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* Area Search & Tambah Data */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-input {
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 6px;
+    color: #333;
+    width: 200px;
+}
+
+.tambah {
+    background: #2b2222; 
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Header Tabel Merah Solid */
+th {
+    background: #ad0505; 
+    color: white;
+    padding: 15px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 15px;
+    color: white;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.edit { background: #4c8d16; padding: 6px 12px; border-radius: 4px; color: white; text-decoration: none; font-weight: bold;}
+.hapus { background: #e71f1f; padding: 6px 12px; border-radius: 4px; color: white; text-decoration: none; font-weight: bold;}
+
+/* --- PERBAIKAN FOOTER: biru & JELAS --- */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #ad0505; /* Diubah ke biru solid sesuai header agar jelas */
+    color: white;
+    font-weight: bold;
+    margin-top: auto;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.3); /* Tambahan bayangan agar terpisah dari body */
+}
